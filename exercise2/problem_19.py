@@ -17,6 +17,17 @@ for byte in bytes_list:
 
 print()
 
+
+# More loops  :-) 
+n = 4
+for i in range(1, n):
+    print(i)
+
+name = ['mark', 'jhon', 'kurt', 'paul']
+
+for names in name:
+    print(names)
+
 # Counters 
 
 numbers = [12, 13, 42, 53, 32, 12]
